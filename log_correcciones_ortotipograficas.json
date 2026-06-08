@@ -1,0 +1,120 @@
+[
+  {
+    "id": "H0001_A_emocional",
+    "n_correcciones": 0,
+    "correcciones": []
+  },
+  {
+    "id": "H0001_B_conceptual",
+    "n_correcciones": 0,
+    "correcciones": []
+  },
+  {
+    "id": "H0002_A_emocional",
+    "n_correcciones": 0,
+    "correcciones": []
+  },
+  {
+    "id": "H0002_B_conceptual",
+    "n_correcciones": 0,
+    "correcciones": []
+  },
+  {
+    "id": "H0003_A_emocional",
+    "n_correcciones": 8,
+    "correcciones": [
+      "'nos mirabamos' → 'nos mirábamos'",
+      "'pero ahi estaba' → 'pero ahí estaba'",
+      "'que pesaba mas que' → 'que pesaba más que'",
+      "'entró en la porteria' → 'entró en la portería'",
+      "'en el ultimo segundo' → 'en el último segundo'",
+      "'como si al hacerlo pudieramos romper' → 'como si al hacerlo pudiéramos romper'",
+      "'romper algo mas de lo' → 'romper algo más de lo'",
+      "'lo que no se dice tambien puede ganar' → 'lo que no se dice también puede ganar'"
+    ]
+  },
+  {
+    "id": "H0003_B_conceptual",
+    "n_correcciones": 2,
+    "correcciones": [
+      "'estaba hecho para mi,' → 'estaba hecho para mí,'",
+      "'le vi a el por la calle' → 'le vi a él por la calle'"
+    ]
+  },
+  {
+    "id": "H0004_A_emocional",
+    "n_correcciones": 3,
+    "correcciones": [
+      "'La enorme nube negra confirmo sus sospechas' → 'La enorme nube negra confirmó sus sospechas'",
+      "'Cuando llego a la puerta' → 'Cuando llegó a la puerta'",
+      "'Jaime se quedo congelado' → 'Jaime se quedó congelado'"
+    ]
+  },
+  {
+    "id": "H0004_B_conceptual",
+    "n_correcciones": 2,
+    "correcciones": [
+      "'contra los mas indefensos' → 'contra los más indefensos'",
+      "'primogénito de Juan alcanzo la mayoría' → 'primogénito de Juan alcanzó la mayoría'"
+    ]
+  },
+  {
+    "id": "H1001_B_conceptual",
+    "n_correcciones": 2,
+    "correcciones": [
+      "'Ningun área de mejora' → 'Ninguna área de mejora'",
+      "'descubrir que estaba pasando' → 'descubrir qué estaba pasando'"
+    ]
+  },
+  {
+    "id": "H1001_A_emocional",
+    "n_correcciones": 0,
+    "correcciones": []
+  },
+  {
+    "id": "H1002_B_conceptual",
+    "n_correcciones": 3,
+    "correcciones": [
+      "'Tu me mirabas fijamente' → 'Tú me mirabas fijamente'",
+      "'cuando se silencio invadió la habitación' → 'cuando el silencio invadió la habitación'",
+      "'en como tu mano dejo de buscar' → 'en como tu mano dejó de buscar'"
+    ]
+  },
+  {
+    "id": "H1002_A_emocional",
+    "n_correcciones": 2,
+    "correcciones": [
+      "'María intento de todo' → 'María intentó de todo'",
+      "'observo las marcas' → 'observó las marcas'"
+    ]
+  },
+  {
+    "id": "H1003_B_conceptual",
+    "n_correcciones": 1,
+    "correcciones": [
+      "'Suelo coger el autobus' → 'Suelo coger el autobús'"
+    ]
+  },
+  {
+    "id": "H1003_A_emocional",
+    "n_correcciones": 1,
+    "correcciones": [
+      "'\"¡No voy a participar más en tus sucios negocios!' → '\"¡No voy a participar más en tus sucios negocios!\"'"
+    ]
+  },
+  {
+    "id": "H1004_B_conceptual",
+    "n_correcciones": 1,
+    "correcciones": [
+      "'añadida al este coctel' → 'añadida a este coctel'"
+    ]
+  },
+  {
+    "id": "H1004_A_emocional",
+    "n_correcciones": 2,
+    "correcciones": [
+      "'había ido mucho mas allá' → 'había ido mucho más allá'",
+      "'ese día no me quede a merendar' → 'ese día no me quedé a merendar'"
+    ]
+  }
+]

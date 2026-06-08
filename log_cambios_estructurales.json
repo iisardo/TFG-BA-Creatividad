@@ -1,0 +1,198 @@
+{
+  "humanos": [
+    {
+      "id": "H0001_A_emocional",
+      "n_palabras_original": 143,
+      "n_palabras_procesado": 135,
+      "eliminacion_frase_prompt": true
+    },
+    {
+      "id": "H0001_B_conceptual",
+      "n_palabras_original": 151,
+      "n_palabras_procesado": 135,
+      "eliminacion_frase_prompt": true
+    },
+    {
+      "id": "H0002_A_emocional",
+      "n_palabras_original": 188,
+      "n_palabras_procesado": 188,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H0002_B_conceptual",
+      "n_palabras_original": 200,
+      "n_palabras_procesado": 200,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H0003_A_emocional",
+      "n_palabras_original": 177,
+      "n_palabras_procesado": 177,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H0003_B_conceptual",
+      "n_palabras_original": 177,
+      "n_palabras_procesado": 177,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H0004_A_emocional",
+      "n_palabras_original": 195,
+      "n_palabras_procesado": 195,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H0004_B_conceptual",
+      "n_palabras_original": 184,
+      "n_palabras_procesado": 184,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H1001_B_conceptual",
+      "n_palabras_original": 151,
+      "n_palabras_procesado": 151,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H1001_A_emocional",
+      "n_palabras_original": 192,
+      "n_palabras_procesado": 192,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H1002_B_conceptual",
+      "n_palabras_original": 152,
+      "n_palabras_procesado": 152,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H1002_A_emocional",
+      "n_palabras_original": 193,
+      "n_palabras_procesado": 193,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H1003_B_conceptual",
+      "n_palabras_original": 197,
+      "n_palabras_procesado": 197,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H1003_A_emocional",
+      "n_palabras_original": 175,
+      "n_palabras_procesado": 175,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H1004_B_conceptual",
+      "n_palabras_original": 199,
+      "n_palabras_procesado": 199,
+      "eliminacion_frase_prompt": false
+    },
+    {
+      "id": "H1004_A_emocional",
+      "n_palabras_original": 200,
+      "n_palabras_procesado": 200,
+      "eliminacion_frase_prompt": false
+    }
+  ],
+  "ia": [
+    {
+      "id": "Claude-Opus-4_7_prompt_A_emocional_seed1",
+      "n_palabras_original": 183,
+      "n_palabras_procesado": 182,
+      "eliminacion_titulo": true
+    },
+    {
+      "id": "Claude-Opus-4_7_prompt_A_emocional_seed2",
+      "n_palabras_original": 185,
+      "n_palabras_procesado": 184,
+      "eliminacion_titulo": true
+    },
+    {
+      "id": "Claude-Opus-4_7_prompt_B_conceptual_seed1",
+      "n_palabras_original": 181,
+      "n_palabras_procesado": 180,
+      "eliminacion_titulo": true
+    },
+    {
+      "id": "Claude-Opus-4_7_prompt_B_conceptual_seed2",
+      "n_palabras_original": 181,
+      "n_palabras_procesado": 180,
+      "eliminacion_titulo": true
+    },
+    {
+      "id": "DeepSeek-V4-Pro_prompt_A_emocional_seed1",
+      "n_palabras_original": 200,
+      "n_palabras_procesado": 200,
+      "eliminacion_titulo": false
+    },
+    {
+      "id": "DeepSeek-V4-Pro_prompt_A_emocional_seed2",
+      "n_palabras_original": 169,
+      "n_palabras_procesado": 169,
+      "eliminacion_titulo": false
+    },
+    {
+      "id": "DeepSeek-V4-Pro_prompt_B_conceptual_seed1",
+      "n_palabras_original": 161,
+      "n_palabras_procesado": 161,
+      "eliminacion_titulo": false
+    },
+    {
+      "id": "DeepSeek-V4-Pro_prompt_B_conceptual_seed2",
+      "n_palabras_original": 195,
+      "n_palabras_procesado": 195,
+      "eliminacion_titulo": false
+    },
+    {
+      "id": "GPT-5_5_prompt_A_emocional_seed1",
+      "n_palabras_original": 164,
+      "n_palabras_procesado": 163,
+      "eliminacion_titulo": true
+    },
+    {
+      "id": "GPT-5_5_prompt_A_emocional_seed2",
+      "n_palabras_original": 171,
+      "n_palabras_procesado": 171,
+      "eliminacion_titulo": false
+    },
+    {
+      "id": "GPT-5_5_prompt_B_conceptual_seed1",
+      "n_palabras_original": 177,
+      "n_palabras_procesado": 177,
+      "eliminacion_titulo": false
+    },
+    {
+      "id": "GPT-5_5_prompt_B_conceptual_seed2",
+      "n_palabras_original": 165,
+      "n_palabras_procesado": 165,
+      "eliminacion_titulo": false
+    },
+    {
+      "id": "Grok-4_3_prompt_A_emocional_seed1",
+      "n_palabras_original": 176,
+      "n_palabras_procesado": 176,
+      "eliminacion_titulo": false
+    },
+    {
+      "id": "Grok-4_3_prompt_A_emocional_seed2",
+      "n_palabras_original": 168,
+      "n_palabras_procesado": 168,
+      "eliminacion_titulo": false
+    },
+    {
+      "id": "Grok-4_3_prompt_B_conceptual_seed1",
+      "n_palabras_original": 182,
+      "n_palabras_procesado": 182,
+      "eliminacion_titulo": false
+    },
+    {
+      "id": "Grok-4_3_prompt_B_conceptual_seed2",
+      "n_palabras_original": 170,
+      "n_palabras_procesado": 170,
+      "eliminacion_titulo": false
+    }
+  ]
+}
